@@ -1,0 +1,15 @@
+# Core dependencies with compatible versions
+streamlit==1.29.0
+openai>=1.12.0
+azure-identity>=1.15.0
+playwright>=1.40.0
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+
+# Note: If you encounter issues, you may need to install these separately:
+# pip install streamlit
+# pip install openai
+# pip install azure-identity
+# pip install playwright
+# pip install python-dotenv
+# pip install Pillow
